@@ -18,12 +18,14 @@ TO DO:
 
 * create pandas dataframe from python [] with objects of attributes
 * create list of names and positions from api call to spotify top100 playlist
+* create pandas dataframe with name and position 
+* merge name and position dataframe with attributes dataframe 
 * create scatterplots plotting x axis postition and attributes 
 * create scatterplot for each attribute 
 * create line for each attribute 
 * create regression value for each attribute comparing position to attribute 
 * perhaps combine 5 attributes that look important into one plot
-* create different coloured lines for each attribite 
+* create different coloured lines for each attribute 
 
 
 choose year 2014 from billboard list 
