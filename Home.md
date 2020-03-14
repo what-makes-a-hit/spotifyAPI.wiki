@@ -16,10 +16,7 @@ https://openweathermap.org/history
 
 TO DO: 
 
-* create pandas dataframe from python [] with objects of attributes
-* save json objects from playlist and attribute calls as file to avoid having to keep calling the api 
-* create list of names and positions from api call to spotify top100 playlist
-* create pandas dataframe with name and position 
+
 * merge name and position dataframe with attributes dataframe 
 * create scatterplots plotting x axis postition and attributes 
 * create scatterplot for each attribute 
@@ -39,4 +36,9 @@ IN PROGRESS:
 
 
 DONE: 
+
+* create pandas dataframe from python [] with objects of attributes
+* save json objects from playlist and attribute calls as file to avoid having to keep calling the api 
+* create list of names and positions from api call to spotify top100 playlist
+* create pandas dataframe with name and position 
 
