@@ -24,6 +24,9 @@ TO DO:
 * create regression value for each attribute comparing position to attribute 
 * perhaps combine 5 attributes that look important into one plot
 * create different coloured lines for each attribute 
+* create correlation for each attribute vs position and vs popularity
+* create 2 bar charts for position and popularity. Compare each attribute with correlation in chart 
+
 
 
 choose year 2014 from billboard list 
