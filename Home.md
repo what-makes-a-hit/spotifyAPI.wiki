@@ -45,3 +45,9 @@ DONE:
 * create list of names and positions from api call to spotify top100 playlist
 * create pandas dataframe with name and position 
 
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html
+
+We can use this test, if we observe two independent samples from the same or different population, e.g. exam scores of boys and girls or of two ethnic groups. The test measures whether the average (expected) value differs significantly across samples. If we observe a large p-value, for example larger than 0.05 or 0.1, then we cannot reject the null hypothesis of identical average scores. If the p-value is smaller than the threshold, e.g. 1%, 5% or 10%, then we reject the null hypothesis of equal averages.
+
+
+
